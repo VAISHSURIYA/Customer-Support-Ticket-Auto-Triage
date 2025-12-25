@@ -1,0 +1,9 @@
+Ticket_ID,Subject,Description,Category,Priority,Timestamp
+1,App crash,The application crashes when I click the submit button,Bug Report,High,1/1/2024 10:30
+2,New feature request,Please add dark mode to the application,Feature Request,Low,1/2/2024 11:00
+3,Login issue,Unable to login with my correct credentials,Account Management,High,1/3/2024 9:45
+4,Billing error,Charged twice for my monthly subscription,Billing Inquiry,High,1/4/2024 14:20
+5,Server error,Getting error 500 on dashboard,Technical Issue,Medium,1/5/2024 16:10
+6,Invoice request,Need invoice copy for last payment,Billing Inquiry,Low,1/6/2024 12:00
+7,Account locked,My account is locked after failed attempts,Account Management,High,1/7/2024 8:50
+8,Performance issue,App is very slow and unresponsive,Technical Issue,Medium,1/8/2024 17:30
